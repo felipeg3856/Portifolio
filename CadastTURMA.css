@@ -1,0 +1,68 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  margin: 20px;
+  display: flex;
+  justify-content: center;
+  flex-direction: row;
+  align-items: center;
+  gap: 20px;
+  margin-top: 90px;
+  background-image: url("download\ \(2\).jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+label,
+input,
+select,
+button {
+  display: block;
+  margin-bottom: 10px;
+  color: white;
+}
+
+input,
+select,
+button {
+   padding: 6px;
+   color: black;
+}
+h2{
+  color: white;
+}
+/* Tablet (a partir de 768px) */
+@media (min-width: 768px) {
+  nav {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .apresentacao h1 {
+    font-size: 2.5rem;
+  }
+
+  .lista-projetos {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem 2.5rem;
+  }
+}
+
+/* PC / Desktop (a partir de 1024px) */
+@media (min-width: 1024px) {
+  .apresentacao h1 {
+    font-size: 2.8rem;
+  }
+
+  section {
+    padding: 2.6rem 0;
+  }
+
+  .lista-projetos {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2.25rem 2.5rem;
+  }
+}

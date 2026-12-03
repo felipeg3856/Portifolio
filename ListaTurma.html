@@ -3,36 +3,27 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#101327">
     <title>Lista de Turmas</title>
     <link rel="stylesheet" href="ListaTurma.css">
 </head>
 <body>
     <main>
-        <h1>Lista de Turmas</h1>
-
+        <header class="page-header">
+            <p class="eyebrow">PORTFÓLIO</p>
+            <h1>Lista de Turmas</h1>
+            <p class="subtitulo">Consulte as turmas cadastradas e seus professores.</p>
+            <a class="voltar" href="index.html">← Voltar ao portfólio</a>
+        </header>
         <section aria-labelledby="titulo-turmas">
             <h2 id="titulo-turmas">Turmas cadastradas</h2>
             <div class="tabela-responsiva">
                 <table>
-                    <thead>
-                        <tr>
-                            <th scope="col">Nome da Turma</th>
-                            <th scope="col">Professor</th>
-                        </tr>
-                    </thead>
+                    <thead><tr><th scope="col">Nome da Turma</th><th scope="col">Professor</th></tr></thead>
                     <tbody>
-                        <tr>
-                            <td>1DTM</td>
-                            <td>Mario</td>
-                        </tr>
-                        <tr>
-                            <td>1QSD</td>
-                            <td>Bruna</td>
-                        </tr>
-                        <tr>
-                            <td>1ETM</td>
-                            <td>Savio</td>
-                        </tr>
+                        <tr><td data-label="Nome da turma">1DTM</td><td data-label="Professor">Mario</td></tr>
+                        <tr><td data-label="Nome da turma">1QSD</td><td data-label="Professor">Bruna</td></tr>
+                        <tr><td data-label="Nome da turma">1ETM</td><td data-label="Professor">Savio</td></tr>
                     </tbody>
                 </table>
             </div>

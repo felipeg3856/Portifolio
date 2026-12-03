@@ -14,9 +14,7 @@
 }
 
 /* Base */
-*,
-*::before,
-*::after { box-sizing: border-box; }
+* { box-sizing: border-box; }
 
 body {
   display: grid;
@@ -90,8 +88,6 @@ button {
   cursor: pointer;
 }
 
-button:hover { background: #a5c8ed; }
-
 .link-voltar {
   display: block;
   margin-top: 14px;
@@ -99,8 +95,6 @@ button:hover { background: #a5c8ed; }
   text-align: center;
   text-decoration: none;
 }
-
-.link-voltar:hover { color: var(--texto); text-decoration: underline; }
 
 :focus-visible { outline: 2px solid var(--destaque); outline-offset: 3px; }
 

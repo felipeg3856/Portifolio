@@ -3,32 +3,26 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#101327">
     <title>Lista de Alunos</title>
     <link rel="stylesheet" href="ListaAluno.css">
 </head>
 <body>
     <main>
-        <h1>Lista de Alunos</h1>
-
+        <header class="page-header">
+            <p class="eyebrow">PORTFÓLIO</p>
+            <h1>Lista de Alunos</h1>
+            <p class="subtitulo">Consulte os alunos cadastrados e suas turmas.</p>
+            <a class="voltar" href="index.html">← Voltar ao portfólio</a>
+        </header>
         <section aria-labelledby="titulo-alunos">
             <h2 id="titulo-alunos">Alunos cadastrados</h2>
             <div class="tabela-responsiva">
                 <table>
-                    <thead>
-                        <tr>
-                            <th scope="col">Nome do Aluno</th>
-                            <th scope="col">Turma</th>
-                        </tr>
-                    </thead>
+                    <thead><tr><th scope="col">Nome do Aluno</th><th scope="col">Turma</th></tr></thead>
                     <tbody>
-                        <tr>
-                            <td>Felipe</td>
-                            <td>1DTM</td>
-                        </tr>
-                        <tr>
-                            <td>Murillo</td>
-                            <td>1ETM</td>
-                        </tr>
+                        <tr><td data-label="Nome do aluno">Felipe</td><td data-label="Turma">1DTM</td></tr>
+                        <tr><td data-label="Nome do aluno">Murillo</td><td data-label="Turma">1ETM</td></tr>
                     </tbody>
                 </table>
             </div>

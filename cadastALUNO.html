@@ -1,42 +1,59 @@
 <!DOCTYPE html>
-<html lang="pt-br">
-
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#101327">
     <link rel="stylesheet" href="cadastALUNO.css">
-    <title>Document</title>
+    <title>Cadastro de Aluno</title>
 </head>
-
 <body>
-  <form>
-    <h2>Cadastro de aluno</h2>
+    <main class="pagina-cadastro">
+        <form action="index.html" method="get">
+            <header class="cabecalho-formulario">
+                <span class="etiqueta">PORTFÓLIO</span>
+                <h1>Cadastro de aluno</h1>
+                <p>Preencha seus dados para continuar.</p>
+            </header>
 
-    <label>Nome</label>
-    <input type="text" required />
+            <div class="campo">
+                <label for="nome">Nome</label>
+                <input type="text" id="nome" name="nome" autocomplete="name" placeholder="Seu nome completo" required>
+            </div>
 
-    <label>Senha</label>
-    <input type="password" required />
+            <div class="campo">
+                <label for="senha">Senha</label>
+                <input type="password" id="senha" name="senha" autocomplete="new-password" placeholder="Crie uma senha" required>
+            </div>
 
-    <label>Areas de Experiencia</label>
-    <input type="text">
+            <div class="campo">
+                <label for="experiencia">Áreas de experiência</label>
+                <input type="text" id="experiencia" name="experiencia" placeholder="Ex.: desenvolvimento web">
+            </div>
 
-    <label>Tecnologias Conhecidas</label>
-    <input type="text">
-    
-    <label>Habilidades</label>
-    <input type="text">
+            <div class="campo">
+                <label for="tecnologias">Tecnologias conhecidas</label>
+                <input type="text" id="tecnologias" name="tecnologias" placeholder="Ex.: HTML, CSS, JavaScript">
+            </div>
 
-    <label>Turma</label>
-    <select required>
-      <option value="">Selecione</option>
-      <option>1DTM</option>
-      <option>2DTM</option>
-      <option>2QSD</option>
-    </select>
+            <div class="campo">
+                <label for="habilidades">Habilidades</label>
+                <input type="text" id="habilidades" name="habilidades" placeholder="Ex.: comunicação, trabalho em equipe">
+            </div>
 
-    <button type="submit"><a href="index.html">Entrar</a></button>
-  </form>
+            <div class="campo">
+                <label for="turma">Turma</label>
+                <select id="turma" name="turma" required>
+                    <option value="">Selecione sua turma</option>
+                    <option value="1DTM">1DTM</option>
+                    <option value="2DTM">2DTM</option>
+                    <option value="2QSD">2QSD</option>
+                </select>
+            </div>
+
+            <button type="submit">Concluir cadastro</button>
+            <a class="link-voltar" href="index.html">Voltar ao portfólio</a>
+        </form>
+    </main>
 </body>
-
 </html>

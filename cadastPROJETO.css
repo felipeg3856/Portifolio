@@ -1,50 +1,110 @@
-/* Estilos simples e responsivos do formulário */
+/* =========================
+   Formulário
+   Altere --imagem-fundo para escolher outra imagem.
+   ========================= */
 :root {
   color-scheme: dark;
   --fundo: #101827;
   --cartao: rgba(18, 27, 43, .92);
   --texto: #f4f6fa;
-  --suave: #b9c4d3;
+  --texto-suave: #b9c4d3;
   --borda: #34445b;
   --destaque: #8fb8e8;
-  /* Troque o caminho abaixo para mudar a imagem de fundo. */
   --imagem-fundo: url("download (3).jpg");
 }
-*, *::before, *::after { box-sizing: border-box; }
+
+/* Base */
+*,
+*::before,
+*::after { box-sizing: border-box; }
+
 body {
-  min-height: 100vh; margin: 0; padding: 24px 16px; display: grid; place-items: center;
-  color: var(--texto); font: 16px/1.5 "Segoe UI", Arial, sans-serif;
-  background: linear-gradient(rgba(9, 16, 28, .78), rgba(9, 16, 28, .88)), var(--imagem-fundo) center / cover fixed, var(--fundo);
+  display: grid;
+  min-height: 100vh;
+  place-items: center;
+  margin: 0;
+  padding: 24px 16px;
+  color: var(--texto);
+  font: 16px/1.5 "Segoe UI", Arial, sans-serif;
+  background:
+    linear-gradient(rgba(9, 16, 28, .78), rgba(9, 16, 28, .88)),
+    var(--imagem-fundo) center / cover fixed,
+    var(--fundo);
 }
+
+/* Cartão e título */
 .pagina-cadastro { width: min(100%, 560px); margin: auto; }
+
 form {
-  width: 100%; padding: clamp(22px, 5vw, 36px); border: 1px solid var(--borda);
-  border-radius: 14px; background: var(--cartao); box-shadow: 0 16px 40px #0004;
-  backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+  width: 100%;
+  padding: clamp(22px, 5vw, 36px);
+  border: 1px solid var(--borda);
+  border-radius: 12px;
+  background: var(--cartao);
+  box-shadow: 0 10px 28px #0003;
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
 }
-.cabecalho-formulario { margin-bottom: 24px; }
-.etiqueta { color: var(--destaque); font-size: .75rem; font-weight: 700; letter-spacing: .12em; }
+
+.cabecalho-formulario { margin-bottom: 22px; }
+.etiqueta { color: var(--destaque); font-size: .75rem; font-weight: 700; }
 h1 { margin: 8px 0 0; font-size: clamp(1.65rem, 5vw, 2.1rem); line-height: 1.2; }
-.cabecalho-formulario p { margin: 10px 0 0; color: var(--suave); }
+.cabecalho-formulario p { margin: 10px 0 0; color: var(--texto-suave); }
+
+/* Campos */
 .campo { margin-top: 16px; }
 label { display: block; margin-bottom: 6px; font-weight: 600; }
-input, select, textarea {
-  width: 100%; min-height: 46px; padding: 11px 12px; border: 1px solid var(--borda);
-  border-radius: 8px; background: #0c1421; color: var(--texto); font: inherit;
+
+input,
+select,
+textarea {
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 12px;
+  border: 1px solid var(--borda);
+  border-radius: 7px;
+  background: #0c1421;
+  color: var(--texto);
+  font: inherit;
 }
-input::placeholder, textarea::placeholder { color: #8e9caf; }
-input:focus, select:focus, textarea:focus { outline: 2px solid var(--destaque); outline-offset: 2px; }
+
+input::placeholder,
+textarea::placeholder { color: #8e9caf; }
+
+input:focus,
+select:focus,
+textarea:focus { outline: 2px solid var(--destaque); outline-offset: 2px; }
+
+/* Ações e navegação */
 button {
-  width: 100%; min-height: 46px; margin-top: 24px; padding: 11px 16px; border: 0;
-  border-radius: 8px; background: var(--destaque); color: #102033; font: inherit;
-  font-weight: 700; cursor: pointer;
+  width: 100%;
+  min-height: 44px;
+  margin-top: 22px;
+  padding: 10px 16px;
+  border: 0;
+  border-radius: 7px;
+  background: var(--destaque);
+  color: #102033;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
 }
-button:hover { background: #b5d1f1; }
-.link-voltar { display: block; margin-top: 16px; color: var(--suave); text-align: center; text-decoration: none; }
+
+button:hover { background: #a5c8ed; }
+
+.link-voltar {
+  display: block;
+  margin-top: 14px;
+  color: var(--texto-suave);
+  text-align: center;
+  text-decoration: none;
+}
+
 .link-voltar:hover { color: var(--texto); text-decoration: underline; }
+
 :focus-visible { outline: 2px solid var(--destaque); outline-offset: 3px; }
+
 @media (max-width: 600px) {
   body { padding: 16px 12px; background-attachment: scroll; }
-  form { border-radius: 12px; }
+  form { border-radius: 10px; }
 }
-@media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; } }

@@ -1,114 +1,90 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
 body {
-  margin: 0;
   min-height: 100vh;
+  margin: 0;
+  padding: 20px;
   display: grid;
   place-items: center;
-  background: url("Codage\ Numérique\ Binaire\ Abstrait\ Fond\ Noir\ Photo\ Et\ Image\ en\ Téléchargement\ Gratuit\ -\ Pngtree.jpg") center / cover no-repeat;
-  font-family: Arial, sans-serif;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.7)),
+    url("Codage Numérique Binaire Abstrait Fond Noir Photo Et Image en Téléchargement Gratuit - Pngtree.jpg")
+    center / cover no-repeat;
 }
 
 main {
   width: 100%;
-  padding: 12px;
-  box-sizing: border-box;
+  display: grid;
+  place-items: center;
 }
 
 form {
-  width: 400px;
-  margin: 0 auto;
-  padding: 16px;
-  border-radius: 12px;
+  width: min(100%, 560px);
+  padding: clamp(20px, 5vw, 34px);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 16px;
   background: rgba(255, 255, 255, 0.16);
-  backdrop-filter: blur(22px);
-  -webkit-backdrop-filter: blur(22px);
-  border: 1px solid rgba(255, 255, 255, 0.45);
+  color: #fff;
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.25);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
 }
 
 h1 {
-  font-size: 1.35rem;
-  margin-top: 0;
+  margin: 0 0 22px;
+  font-size: clamp(1.4rem, 4vw, 1.8rem);
 }
 
 label {
   display: block;
-  margin-top: 10px;
-  margin-bottom: 4px;
+  margin: 14px 0 6px;
   font-size: 0.95rem;
-}
-
-input,
-button {
-  width: 100%;
-  padding: 9px;
-  box-sizing: border-box;
-  font-size: 16px;
+  font-weight: 600;
 }
 
 input {
-  border-radius: 6px;
-  border: 1px solid rgba(255, 255, 255, 0.45);
-  background: rgba(255, 255, 255, 0.3);
+  display: block;
+  width: 100%;
+  min-height: 46px;
+  padding: 10px 12px;
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  border-radius: 7px;
+  background: rgba(255, 255, 255, 0.88);
+  color: #18181b;
+  font: inherit;
+  font-size: 16px;
 }
 
 button {
-  margin-top: 14px;
-  border: none;
-  border-radius: 6px;
+  width: 100%;
+  min-height: 46px;
+  margin-top: 22px;
+  padding: 10px 16px;
+  border: 0;
+  border-radius: 7px;
+  background: #fff;
+  color: #09090b;
+  font: inherit;
+  font-weight: 700;
   cursor: pointer;
 }
 
-/* Celulares maiores e tablets na vertical (a partir de 480px) */
-@media (min-width: 480px) {
-  main {
-    padding: 20px;
-  }
-
-  form {
-    max-width: 440px;
-    padding: 22px;
-    border-radius: 14px;
-  }
-
-  h1 {
-    font-size: 1.5rem;
-  }
+button:hover {
+  background: #e4e4e7;
 }
 
-/* Tablets na horizontal e telas médias (a partir de 768px) */
-@media (min-width: 768px) and  {
-  main {
-    padding: 28px;
-  }
-
-  form {
-    max-width: 540px;
-    padding: 28px;
-  }
-}
-
-/* Notebooks e desktops padrão (a partir de 1024px) */
-@media (min-width: 1024px) {
-  form {
-    max-width: 620px;
-    padding: 32px;
-  }
-}
-
-/* Telas grandes / monitores wide (a partir de 1440px) */
-@media (min-width: 1440px) {
-  form {
-    max-width: 700px;
-    padding: 36px;
-  }
-}
-
-/* Telas muito baixas na horizontal (ex.: celular deitado) */
-@media (max-height: 520px) and (orientation: landscape) {
+@media (max-width: 480px) {
   body {
-    place-items: start center;
+    padding: 14px;
+    background-attachment: scroll;
   }
 
-  main {
-    padding-block: 16px;
+  form {
+    padding: 22px 18px;
   }
 }

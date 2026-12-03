@@ -1,39 +1,26 @@
-/* =========================
-   Portfólio
-   Troque o arquivo em --imagem-fundo para mudar o fundo.
-   ========================= */
-:root {
-  --fundo: #101827;
-  --texto: #f4f6fa;
-  --texto-suave: #c1cad6;
-  --borda: #34445b;
-  --destaque: #9fc5ef;
-  --cartao: rgba(16, 24, 39, .88);
-  --imagem-fundo: url("Codage Numérique Binaire Abstrait Fond Noir Photo Et Image en Téléchargement Gratuit - Pngtree.jpg");
-}
-
-*,
-*::before,
-*::after { box-sizing: border-box; }
-
-html { scroll-behavior: smooth; }
-
+/* Fundo: troque o nome do arquivo abaixo pela sua imagem */
 body {
   min-height: 100vh;
   margin: 0;
-  color: var(--texto);
+  color: #f4f6fa;
   font: 16px/1.6 "Segoe UI", Arial, sans-serif;
-  background:
-    linear-gradient(rgba(8, 14, 24, .82), rgba(8, 14, 24, .9)),
-    var(--imagem-fundo) center / cover fixed,
-    var(--fundo);
+  background-color: #101827;
+  background-image: linear-gradient(rgba(8, 14, 24, .82), rgba(8, 14, 24, .9)), url("download (2).jpg");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+* {
+  box-sizing: border-box;
 }
 
 header,
 main,
 footer {
   width: min(1120px, calc(100% - 40px));
-  margin-inline: auto;
+  margin: 0 auto;
 }
 
 header { padding: 24px 0 12px; }
@@ -45,12 +32,6 @@ nav {
   gap: 18px;
 }
 
-.marca {
-  color: #fff;
-  font-weight: 700;
-  text-decoration: none;
-}
-
 nav ul {
   display: flex;
   flex-wrap: wrap;
@@ -60,16 +41,16 @@ nav ul {
   list-style: none;
 }
 
-nav ul a {
-  color: var(--texto-suave);
+nav a {
+  color: #c1cad6;
   text-decoration: none;
 }
 
-nav a:hover { color: var(--destaque); }
+nav a:hover { color: #9fc5ef; }
 
 .apresentacao {
   max-width: 720px;
-  padding: clamp(48px, 9vw, 104px) 0;
+  padding: 72px 0;
 }
 
 .apresentacao h1 {
@@ -78,25 +59,12 @@ nav a:hover { color: var(--destaque); }
   line-height: 1.1;
 }
 
-.apresentacao p {
-  color: var(--texto-suave);
-  font-size: clamp(1rem, 2vw, 1.2rem);
-}
+.apresentacao p,
+section p { color: #c1cad6; }
 
 main { padding-bottom: 28px; }
 section { padding: 24px 0; }
 section h2 { margin: 0 0 12px; font-size: 1.25rem; }
-section p { max-width: 75ch; color: var(--texto-suave); }
-
-#habilidades ul,
-#tecnologias ul {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px 22px;
-  margin: 0 0 24px;
-  padding: 0;
-  list-style: none;
-}
 
 .lista-projetos {
   display: grid;
@@ -109,9 +77,9 @@ section p { max-width: 75ch; color: var(--texto-suave); }
   min-width: 0;
   flex-direction: column;
   padding: 14px;
-  border: 1px solid var(--borda);
+  border: 1px solid #34445b;
   border-radius: 10px;
-  background: var(--cartao);
+  background: rgba(16, 24, 39, .88);
 }
 
 .projeto img {
@@ -123,7 +91,7 @@ section p { max-width: 75ch; color: var(--texto-suave); }
 }
 
 .projeto h3 { margin: 12px 0 4px; font-size: 1.1rem; }
-.projeto p { flex: 1; margin: 0 0 14px; color: var(--texto-suave); font-size: .95rem; }
+.projeto p { flex: 1; margin: 0 0 14px; }
 
 .projeto a,
 .botao-contato {
@@ -134,19 +102,16 @@ section p { max-width: 75ch; color: var(--texto-suave); }
   min-height: 42px;
   padding: 8px 14px;
   border-radius: 7px;
-  background: var(--destaque);
+  background: #9fc5ef;
   color: #102033;
   font-weight: 700;
   text-decoration: none;
 }
 
-.projeto a:hover,
-.botao-contato:hover { background: #b5d1f1; }
-
 footer { padding: 12px 0 32px; }
 
 :focus-visible {
-  outline: 2px solid var(--destaque);
+  outline: 2px solid #9fc5ef;
   outline-offset: 3px;
 }
 
@@ -159,19 +124,6 @@ footer { padding: 12px 0 32px; }
   body { background-attachment: scroll; }
   header, main, footer { width: calc(100% - 28px); }
   nav ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); width: 100%; gap: 8px; }
-  nav ul a {
-    display: flex;
-    min-height: 40px;
-    align-items: center;
-    padding: 8px;
-    border: 1px solid var(--borda);
-    border-radius: 7px;
-    font-size: .9rem;
-  }
   .apresentacao { padding: 48px 0 32px; }
   .lista-projetos { grid-template-columns: 1fr; }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  html { scroll-behavior: auto; }
 }

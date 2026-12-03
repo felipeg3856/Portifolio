@@ -1,45 +1,177 @@
-/* Portfólio: estilos diretos e responsivos.
-   Para trocar a imagem de fundo, altere --imagem-fundo. */
+/* =========================
+   Portfólio
+   Troque o arquivo em --imagem-fundo para mudar o fundo.
+   ========================= */
 :root {
-  --fundo: #101827; --cartao: rgba(16, 24, 39, .88); --texto: #f4f6fa;
-  --suave: #c1cad6; --borda: #34445b; --destaque: #9fc5ef;
+  --fundo: #101827;
+  --texto: #f4f6fa;
+  --texto-suave: #c1cad6;
+  --borda: #34445b;
+  --destaque: #9fc5ef;
+  --cartao: rgba(16, 24, 39, .88);
   --imagem-fundo: url("Codage Numérique Binaire Abstrait Fond Noir Photo Et Image en Téléchargement Gratuit - Pngtree.jpg");
 }
-*, *::before, *::after { box-sizing: border-box; }
+
+*,
+*::before,
+*::after { box-sizing: border-box; }
+
 html { scroll-behavior: smooth; }
+
 body {
-  margin: 0; min-height: 100vh; color: var(--texto); font: 16px/1.6 "Segoe UI", Arial, sans-serif;
-  background: linear-gradient(rgba(8, 14, 24, .82), rgba(8, 14, 24, .9)), var(--imagem-fundo) center / cover fixed, var(--fundo);
+  min-height: 100vh;
+  margin: 0;
+  color: var(--texto);
+  font: 16px/1.6 "Segoe UI", Arial, sans-serif;
+  background:
+    linear-gradient(rgba(8, 14, 24, .82), rgba(8, 14, 24, .9)),
+    var(--imagem-fundo) center / cover fixed,
+    var(--fundo);
 }
-header, main, footer { width: min(1120px, calc(100% - 40px)); margin-inline: auto; }
+
+header,
+main,
+footer {
+  width: min(1120px, calc(100% - 40px));
+  margin-inline: auto;
+}
+
 header { padding: 24px 0 12px; }
-nav { display: flex; align-items: center; justify-content: space-between; gap: 18px; }
-.marca { color: #fff; font-weight: 700; text-decoration: none; }
-nav ul { display: flex; flex-wrap: wrap; gap: 8px 16px; margin: 0; padding: 0; list-style: none; }
-nav ul a { color: var(--suave); text-decoration: none; }
-nav a:hover, nav a:focus-visible { color: var(--destaque); }
-.apresentacao { max-width: 720px; padding: clamp(48px, 9vw, 104px) 0; }
-.apresentacao h1 { margin: 0; font-size: clamp(2.3rem, 6vw, 4rem); line-height: 1.1; }
-.apresentacao p { color: var(--suave); font-size: clamp(1rem, 2vw, 1.2rem); }
+
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+}
+
+.marca {
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+nav ul a {
+  color: var(--texto-suave);
+  text-decoration: none;
+}
+
+nav a:hover { color: var(--destaque); }
+
+.apresentacao {
+  max-width: 720px;
+  padding: clamp(48px, 9vw, 104px) 0;
+}
+
+.apresentacao h1 {
+  margin: 0;
+  font-size: clamp(2.3rem, 6vw, 4rem);
+  line-height: 1.1;
+}
+
+.apresentacao p {
+  color: var(--texto-suave);
+  font-size: clamp(1rem, 2vw, 1.2rem);
+}
+
 main { padding-bottom: 28px; }
 section { padding: 24px 0; }
 section h2 { margin: 0 0 12px; font-size: 1.25rem; }
-section p { max-width: 75ch; color: var(--suave); }
-#habilidades ul, #tecnologias ul { display: flex; flex-wrap: wrap; gap: 8px 22px; margin: 0 0 24px; padding: 0; list-style: none; }
-.lista-projetos { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
-.projeto { display: flex; min-width: 0; flex-direction: column; padding: 14px; border: 1px solid var(--borda); border-radius: 10px; background: var(--cartao); }
-.projeto img { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 6px; }
+section p { max-width: 75ch; color: var(--texto-suave); }
+
+#habilidades ul,
+#tecnologias ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 22px;
+  margin: 0 0 24px;
+  padding: 0;
+  list-style: none;
+}
+
+.lista-projetos {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.projeto {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  padding: 14px;
+  border: 1px solid var(--borda);
+  border-radius: 10px;
+  background: var(--cartao);
+}
+
+.projeto img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
 .projeto h3 { margin: 12px 0 4px; font-size: 1.1rem; }
-.projeto p { flex: 1; margin: 0 0 14px; color: var(--suave); font-size: .95rem; }
-.projeto a, .botao-contato { display: inline-flex; align-items: center; justify-content: center; width: fit-content; min-height: 42px; padding: 8px 14px; border-radius: 7px; background: var(--destaque); color: #102033; font-weight: 700; text-decoration: none; }
+.projeto p { flex: 1; margin: 0 0 14px; color: var(--texto-suave); font-size: .95rem; }
+
+.projeto a,
+.botao-contato {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: fit-content;
+  min-height: 42px;
+  padding: 8px 14px;
+  border-radius: 7px;
+  background: var(--destaque);
+  color: #102033;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.projeto a:hover,
+.botao-contato:hover { background: #b5d1f1; }
+
 footer { padding: 12px 0 32px; }
-@media (max-width: 900px) { nav { align-items: flex-start; flex-direction: column; } .lista-projetos { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+:focus-visible {
+  outline: 2px solid var(--destaque);
+  outline-offset: 3px;
+}
+
+@media (max-width: 900px) {
+  nav { align-items: flex-start; flex-direction: column; }
+  .lista-projetos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
 @media (max-width: 600px) {
   body { background-attachment: scroll; }
   header, main, footer { width: calc(100% - 28px); }
   nav ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); width: 100%; gap: 8px; }
-  nav ul a { display: flex; min-height: 40px; align-items: center; padding: 8px; border: 1px solid var(--borda); border-radius: 7px; font-size: .9rem; }
+  nav ul a {
+    display: flex;
+    min-height: 40px;
+    align-items: center;
+    padding: 8px;
+    border: 1px solid var(--borda);
+    border-radius: 7px;
+    font-size: .9rem;
+  }
   .apresentacao { padding: 48px 0 32px; }
   .lista-projetos { grid-template-columns: 1fr; }
 }
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}

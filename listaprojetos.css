@@ -11,9 +11,7 @@
   --destaque: #8fb8e8;
 }
 
-*,
-*::before,
-*::after { box-sizing: border-box; }
+* { box-sizing: border-box; }
 
 body {
   min-height: 100vh;
@@ -42,7 +40,6 @@ h1 { margin: 0; font-size: clamp(1.8rem, 5vw, 2.8rem); line-height: 1.2; }
   text-decoration: none;
 }
 
-.voltar:hover { background: var(--cartao); }
 h2 { margin: 0 0 14px; font-size: 1.25rem; }
 
 /* Tabela no computador */
@@ -66,36 +63,8 @@ tbody tr:last-child td { border-bottom: 0; }
 td a { color: var(--destaque); }
 :focus-visible { outline: 2px solid var(--destaque); outline-offset: 3px; }
 
-/* No celular, cada linha vira um cartão */
 @media (max-width: 640px) {
   body { padding: 20px 12px 28px; }
-  .tabela-responsiva { overflow: visible; border: 0; background: transparent; }
-  table, tbody, tr, td { display: block; width: 100%; }
-  thead {
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    overflow: hidden;
-    clip: rect(0, 0, 0, 0);
-    white-space: nowrap;
-  }
-  tbody { display: grid; gap: 12px; }
-  tbody tr {
-    overflow: hidden;
-    border: 1px solid var(--borda);
-    border-radius: 9px;
-    background: var(--cartao);
-  }
-  td {
-    display: grid;
-    grid-template-columns: minmax(95px, 32%) minmax(0, 1fr);
-    gap: 10px;
-    padding: 12px;
-  }
-  td::before { content: attr(data-label); color: var(--texto-suave); font-size: .85rem; font-weight: 700; }
-  td:last-child { border-bottom: 0; }
-}
-
-@media (max-width: 360px) {
-  td { grid-template-columns: 1fr; gap: 3px; }
+  .tabela-responsiva { overflow-x: auto; }
+  th, td { padding: 12px; }
 }

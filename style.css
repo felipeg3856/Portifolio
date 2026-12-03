@@ -50,7 +50,7 @@ nav ul {
 }
 
 nav a {
-  color: #a1a1aa;
+  color: #ffffff;
   text-decoration: none;
   font-size: 0.9rem;
 }
@@ -68,7 +68,7 @@ nav a:focus {
 }
 
 .apresentacao p {
-  color: #a1a1aa;
+  color: #fdfdff;
   font-size: 1rem;
 }
 
@@ -85,15 +85,10 @@ h2 {
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.12em;
-  color: #a1a1aa;
+  color: #fafafa;
   margin-bottom: 1rem;
 }
 
-#CadastroTurma p {
-  font-size: 1.05rem;
-  color: #f4f4f5;
-  max-width: 70ch;
-}
 #habilidades ul,
 #tecnologias ul {
   list-style: none;
@@ -129,7 +124,7 @@ h2 {
   width: 100%;
   aspect-ratio: 16 / 10;
   object-fit: cover;
-  border: 1px solid rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(100, 98, 98, 0.14);
   margin-bottom: 0.75rem;
 }
 
@@ -142,7 +137,7 @@ h2 {
 
 .projeto p {
   font-size: 0.95rem;
-  color: #a1a1aa;
+  color: #ffffff;
   margin-bottom: 0.35rem;
 }
 
@@ -156,7 +151,7 @@ footer {
   max-width: 920px;
   margin: 0 auto;
   padding: 2rem 1.25rem;
-  color: #71717a;
+  color: hsl(240, 100%, 99%);
   font-size: 0.88rem;
 }
 
@@ -191,4 +186,9 @@ footer {
     grid-template-columns: repeat(3, 1fr);
     gap: 2.25rem 2.5rem;
   }
+}
+.projeto a{
+ border-radius: 10px;
+ background-color: #ffffff;
+ color: #09090b;
 }

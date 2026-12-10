@@ -5,7 +5,7 @@ body {
   color: #f4f6fa;
   font: 16px/1.6 "Segoe UI", Arial, sans-serif;
   background-color: #e7ebf3;
-  background-image: linear-gradient(rgba(114, 114, 114, 0.411), rgba(0, 0, 0, 0.404)), url("Img/pexels-alberto-bocola-517641820-30432708.jpg");
+  background-image: linear-gradient(rgba(114, 114, 114, 0.411), rgba(0, 0, 0, 0.404)), url("Img/pexels-aronvisuals-3719952.jpg");
   background-position: center;
   background-size: cover;
   background-repeat: no-repeat;
@@ -121,7 +121,7 @@ footer { padding: 12px 0 32px; }
 }
 
 @media (max-width: 600px) {
-  body { background-attachment: scroll; }
+  body { background-attachment: scroll; background-image: url("Img/download\ \(10\).jpg"); }
   header, main, footer { width: calc(100% - 28px); }
   nav ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); width: 100%; gap: 8px; }
   .apresentacao { padding: 48px 0 32px; }

@@ -4,8 +4,8 @@ body {
   margin: 0;
   color: #f4f6fa;
   font: 16px/1.6 "Segoe UI", Arial, sans-serif;
-  background-color: #101827;
-  background-image: linear-gradient(rgba(8, 14, 24, .82), rgba(8, 14, 24, .9)), url("download (2).jpg");
+  background-color: #e7ebf3;
+  background-image: linear-gradient(rgba(114, 114, 114, 0.411), rgba(0, 0, 0, 0.404)), url("Img/pexels-alberto-bocola-517641820-30432708.jpg");
   background-position: center;
   background-size: cover;
   background-repeat: no-repeat;
@@ -42,7 +42,7 @@ nav ul {
 }
 
 nav a {
-  color: #c1cad6;
+  color: #ffffff;
   text-decoration: none;
 }
 
@@ -60,7 +60,7 @@ nav a:hover { color: #9fc5ef; }
 }
 
 .apresentacao p,
-section p { color: #c1cad6; }
+section p { color: #feffff; }
 
 main { padding-bottom: 28px; }
 section { padding: 24px 0; }
@@ -77,9 +77,9 @@ section h2 { margin: 0 0 12px; font-size: 1.25rem; }
   min-width: 0;
   flex-direction: column;
   padding: 14px;
-  border: 1px solid #34445b;
+  border: 1px;
   border-radius: 10px;
-  background: rgba(16, 24, 39, .88);
+  background: rgba(63, 64, 65, 0.705);
 }
 
 .projeto img {
@@ -102,7 +102,7 @@ section h2 { margin: 0 0 12px; font-size: 1.25rem; }
   min-height: 42px;
   padding: 8px 14px;
   border-radius: 7px;
-  background: #9fc5ef;
+  background: white;
   color: #102033;
   font-weight: 700;
   text-decoration: none;
